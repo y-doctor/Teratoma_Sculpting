@@ -1,0 +1,16 @@
+# Data files (too large for git)
+anndata_objects/
+*.h5ad
+
+# Slurm output
+*.out
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
